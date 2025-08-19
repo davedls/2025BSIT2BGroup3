@@ -1,0 +1,200 @@
+ .footer-container {
+            background-color: #d2691e;
+            padding: 40px 20px 20px 20px;
+            margin-top: 0%; 
+        }
+
+        .partnership-section {
+            text-align: center;
+            padding-bottom: 40px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            margin-bottom: 40px;
+        }
+
+        .partnership-heading {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: white;
+        }
+
+        .partnership-text {
+            font-size: 16px;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 25px;
+            line-height: 1.5;
+        }
+
+        .contact-button {
+            background-color: #32cd32;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .contact-button:hover {
+            background-color: #228b22;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 30px;
+        }
+
+        .footer-logo-section {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .logo-placeholder {
+            width: 40px;
+            height: 40px;
+            background-color: #e0e0e0;
+            border: 2px solid #ccc;
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+
+        .footer-website-name {
+            font-size: 20px;
+            font-weight: bold;
+            color: white;
+            margin-top: 8px;
+        }
+
+        .footer-column {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .footer-column-title {
+            font-size: 16px;
+            font-weight: bold;
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        .footer-link {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            font-size: 14px;
+            margin-bottom: 8px;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+
+        .footer-link:hover {
+            color: white;
+        }
+
+        .footer-column.legal-payments {
+            grid-column: span 1;
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .copyright-text {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 14px;
+        }
+
+        .footer-icons-section {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .payment-methods {
+            display: flex;
+            gap: 8px;
+        }
+
+        .payment-icon-placeholder {
+            width: 35px;
+            height: 22px;
+            background-color: #e0e0e0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .social-media-icons {
+            display: flex;
+            gap: 10px; 
+        }
+
+        .social-icon {
+            width: 30px;
+            height: 30px;
+            background-color: #e0e0e0;
+            border: 1px solid #ccc;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #d2691e;
+            font-size: 16px;
+        }
+
+        @media (max-width: 900px) {
+            .footer-content {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .footer-logo-section {
+                grid-column: span 2; 
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .footer-content {
+                gap: 30px;
+            }
+
+            .partnership-heading {
+                font-size: 24px;
+            }
+
+            .partnership-text {
+                font-size: 14px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+
+            .footer-icons-section {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+            
+            .footer-logo-section {
+                grid-column: span 1; 
+            }
+        }

@@ -1,0 +1,335 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  padding: 0;
+  width: 100%;
+}
+
+main {
+  flex: 1;
+}
+
+body {
+  background-color: rgb(250, 246, 245);
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 50px 0;
+}
+
+.box {
+  width: 180px;
+  height: 100px;
+  background-color: rgb(255, 255, 255);
+  display: inline-block;
+  text-align: center;
+  line-height: 100px;
+  box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.3);
+  font-weight: bold;
+  font-size: 18px;
+  vertical-align: middle;
+  transition: transform .3s ease, box-shadow .3s ease, background-color .3s ease;
+  cursor: pointer;
+}
+
+a.box {
+  text-decoration: none;
+  color: inherit;
+}
+
+a.box:hover {
+  background-color: #f0f0f0;
+  transform: scale(1.05);
+  box-shadow: 0px 8px 14px rgba(0,0,0,0.4);
+}
+
+.box2 {
+  width: 180px;
+  height: 100px;
+  background-color: rgb(255, 225, 0);
+  display: inline-block;
+  text-align: center;
+  line-height: 100px;
+  box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.3);
+  font-weight: bold;
+  font-size: 18px;
+  vertical-align: middle;
+  transition: transform .3s ease, box-shadow .3s ease, background-color .3s ease;
+  cursor: pointer;
+}
+
+a.box2 {
+  text-decoration: none;
+  color: inherit;
+}
+
+a.box2:hover {
+  background-color: rgb(255, 225, 0);
+  transform: scale(1.05);
+  box-shadow: 0px 8px 14px rgba(0,0,0,0.4);
+}
+
+.box3 {
+  width: 180px;
+  height: 100px;
+  background-color: rgb(255, 255, 255);
+  display: inline-block;
+  text-align: center;
+  line-height: 100px;
+  box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.3);
+  font-weight: bold;
+  font-size: 18px;
+  vertical-align: middle;
+  transition: transform .3s ease, box-shadow .3s ease, background-color .3s ease;
+  cursor: pointer;
+}
+
+a.box3 {
+  text-decoration: none;
+  color: inherit;
+}
+
+a.box3:hover {
+  background-color: #f0f0f0;
+  transform: scale(1.05);
+  box-shadow: 0px 8px 14px rgba(0,0,0,0.4);
+}
+
+.box4 {
+  width: 180px;
+  height: 100px;
+  background-color: rgb(255, 255, 255);
+  display: inline-block;
+  text-align: center;
+  line-height: 100px;
+  box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.3);
+  font-weight: bold;
+  font-size: 18px;
+  vertical-align: middle;
+  transition: transform .3s ease, box-shadow .3s ease, background-color .3s ease;
+  cursor: pointer;
+}
+
+a.box4 {
+  text-decoration: none;
+  color: inherit;
+}
+
+a.box4:hover {
+  background-color: #f0f0f0;
+  transform: scale(1.05);
+  box-shadow: 0px 8px 14px rgba(0,0,0,0.4);
+}
+
+.box5 {
+  width: 180px;
+  height: 100px;
+  background-color: rgba(255, 200, 0, 0.838);
+  display: inline-block;
+  text-align: center;
+  line-height: 100px;
+  box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.3);
+  font-weight: bold;
+  font-size: 18px;
+  vertical-align: middle;
+  transition: transform .3s ease, box-shadow .3s ease, background-color .3s ease;
+  cursor: pointer;
+}
+
+a.box5 {
+  text-decoration: none;
+  color: inherit;
+}
+
+a.box5:hover {
+  background-color: rgba(255, 200, 0, 0.838);
+  transform: scale(1.05);
+  box-shadow: 0px 8px 14px rgba(0,0,0,0.4);
+}
+
+.box6 {
+  width: 180px;
+  height: 100px;
+  background-color: rgba(255, 255, 255, 0.838);
+  display: inline-block;
+  text-align: center;
+  box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.3);
+  font-weight: bold;
+  font-size: 18px;
+  vertical-align: middle;
+  transition: transform .3s ease, box-shadow .3s ease, background-color .3s ease;
+  cursor: pointer;
+}
+
+a.box6 {
+  text-decoration: none;
+  color: inherit;
+}
+
+a.box6:hover {
+  background-color: #f0f0f0;
+  transform: scale(1.05);
+  box-shadow: 0px 8px 14px rgba(0,0,0,0.4);
+}
+
+.row1 {
+  margin-top: 60px;
+  margin-bottom: 20px;
+}
+
+.row {
+  margin-bottom: 20px;
+}
+
+.box img, .box2 img, .box3 img, .box4 img, .box5 img {
+  max-width: 100%;
+  max-height: 100%;
+  vertical-align: middle;
+  object-fit: contain;
+}
+
+.box2 img {
+  max-width: 80%;
+  max-height: 80%;
+}
+
+.box5 img, .box6 img {
+  margin-top: 15px;
+}
+
+.box6 img {
+  max-width: 100%;
+  max-height: 75%;
+  vertical-align: middle;
+  object-fit: contain;
+}
+
+.line {
+  position: relative;
+  top: 88px; 
+  width: 30%;
+  margin-left: 50px;
+}
+
+.line2 {
+  position: relative;
+  top: 79px; 
+  width: 30%;
+  margin-right: 50px;
+}
+
+.title {
+  color: orange;
+  margin-top: 60px; 
+}
+
+.green-header {
+  background-color: #7acd2f;
+  background-image: 
+    url('https://png.pngtree.com/png-vector/20250307/ourmid/pngtree-colorful-organic-fruits-and-vegetables-in-a-shopping-cart-for-fresh-png-image_15736612.png'),
+    url('https://www.pngmart.com/files/7/Grocery-PNG-Photo.png'),
+    url('https://static.vecteezy.com/system/resources/thumbnails/051/960/680/small_2x/an-assortment-of-various-grocery-items-including-fruits-bread-cereals-and-jars-arranged-neatly-for-display-perfect-for-food-related-projects-png.png');
+  background-position: left 80px, center center, calc(100% + 115px) 70px;
+  background-repeat: no-repeat, no-repeat, no-repeat;
+  background-size: 450px auto, 800px auto, 650px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 100px;
+  position: relative;
+  margin-top: -60px; 
+  z-index: 0; 
+}
+
+.maintitle {
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: 70px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.taglinebox {
+  width: 600px;
+  height: 70px;
+  background-color: orange;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  font-size: 35px;
+  border-radius: 50px;
+  margin-top: 5px;
+}
+
+@media (max-width: 768px) {
+  .maintitle {
+    font-size: 40px;
+    text-align: center;
+  }
+
+  .taglinebox {
+    width: 90%;
+    font-size: 20px;
+    height: auto;
+    padding: 10px;
+    margin: 0 auto;
+  }
+
+  .green-header {
+    padding: 20px;
+    background-size: 180px auto, 260px auto, 200px auto;
+    background-position: 80px top, center top 20px, right 50px; 
+    background-repeat: no-repeat, no-repeat, no-repeat;
+  }
+
+  .box, .box2, .box3, .box4, .box5, .box6 {
+    width: 45%;
+    height: 150px;
+    padding: 10px;
+    margin: 10px 2.5%;
+    box-sizing: border-box;
+    text-align: center;
+    line-height: 150px;
+    font-weight: bold;
+    font-size: 18px;
+    display: inline-block;
+    vertical-align: middle;
+    box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.3);
+  }
+
+  .box { background-color: rgb(255, 255, 255); }
+  .box2 { background-color: rgb(255, 225, 0); }
+  .box3 { background-color: rgb(255, 255, 255); }
+  .box4 { background-color: rgb(255, 255, 255); }
+  .box5 { background-color: rgba(255, 200, 0, 0.838); }
+  .box6 { background-color: rgba(255, 255, 255, 0.838); }
+
+  .box img, .box2 img, .box3 img, .box4 img, .box5 img, .box6 img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .green-header {
+    background-size: 120px auto, 320px auto, 200px auto; 
+    background-position: left 100px, center 0px, right 70px;
+  }
+
+  .box, .box2, .box3, .box4, .box5, .box6 {
+    width: 90%;
+    height: 150px;
+    margin: 10px auto;
+    line-height: 150px;
+  }
+
+  .line, .line2 {
+    display: none;
+  }
+}

@@ -1,0 +1,209 @@
+body {
+            background-color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            position: relative;
+        }
+
+        .green-header {
+            background-color: #7acd2f;
+            background-image: 
+                url('https://png.pngtree.com/png-vector/20250307/ourmid/pngtree-colorful-organic-fruits-and-vegetables-in-a-shopping-cart-for-fresh-png-image_15736612.png'),
+                url('https://www.pngmart.com/files/7/Grocery-PNG-Photo.png'),
+                url('https://static.vecteezy.com/system/resources/thumbnails/051/960/680/small_2x/an-assortment-of-various-grocery-items-including-fruits-bread-cereals-and-jars-arranged-neatly-for-display-perfect-for-food-related-projects-png.png');
+            background-position: left 80px, center center, calc(100% + 115px) 70px;
+            background-repeat: no-repeat, no-repeat, no-repeat;
+            background-size: 450px auto, 800px auto, 650px auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 50px 100px;
+            position: relative;
+            margin-top: -3px; 
+            z-index: 0; 
+}
+
+.content-wrapper {
+    margin-bottom: 115px; /* adjust the space before footer */
+}
+
+        .maintitle {
+            color: white;
+            font-family: Arial, sans-serif;
+            font-size: 70px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .taglinebox {
+            width: 600px;
+            height: 70px;
+            background-color: orange;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+            font-size: 35px;
+            border-radius: 50px;
+            margin-top: 5px;
+        }
+
+        .row {
+            display: flex;
+            justify-content: center;
+            gap: 0px;     
+            flex-wrap: wrap;
+        }
+
+        .role {
+            position: relative;  
+            width: 50%;       
+            display: inline-block;
+        }
+
+        .role img {
+            width: 100%;      
+            margin-top: 20px;   
+            height: auto;
+            display: block;
+            box-shadow: 0 6px 10px rgba(0,0,0,0.3);
+        }
+
+        .choose {
+            position: absolute;   
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-color: rgb(124, 207, 41);
+            width: 50%;
+            height: 30%;
+            font-family: Arial, sans-serif;
+            font-size: 2vw;
+            font-weight: bold;
+            color: white;
+            text-decoration: none;
+            cursor: pointer;
+            transition: transform .3s ease, box-shadow .3s ease, background-color .3s ease;
+            aspect-ratio: 2/1;
+            
+            display: flex;            
+            flex-direction: column;  
+            justify-content: center; 
+            align-items: center;      
+            gap: 10px;                
+        }
+
+        .choose .icon {
+            width: 5vw;     
+            height: auto;   
+        }
+
+        .choose.customer { 
+            background-color: rgba(124, 207, 41, 1); 
+        }
+
+        .choose.customer:hover {
+            background-color: rgba(124, 207, 41, 0.8);
+            transform: translate(-50%, -50%) scale(1.05);
+            box-shadow: 0px 8px 14px rgba(0,0,0,0.4);
+        }
+
+        .choose.staff { 
+            background-color: rgba(255, 157, 0, 1); 
+        }
+
+        .choose.staff:hover {
+            background-color: rgba(255, 157, 0, 0.8);
+            transform: translate(-50%, -50%) scale(1.05);
+            box-shadow: 0px 8px 14px rgba(0,0,0,0.4);
+        }
+
+        .icon {
+            box-shadow: none !important;
+        }
+
+        .bg1 {
+            position: absolute;
+            top: 450px;  
+            left: 0px;  
+            width: 750px;
+            height: 750px;
+            z-index: 1;  
+            opacity: 0.9;
+        }
+        .bg2 {
+            position: absolute;
+            top: 450px;  
+            left: 750px;  
+            width: 750px;
+            height: 750px;
+            z-index: 1;  
+            opacity: 0.9;
+        }
+
+        .welcome{
+            margin-top: 20px;
+            color: orange;
+        }
+        .line{
+            position: relative;
+            top: 50px;
+            width: 30%;
+            margin-left: 50px;
+        }
+        .line2{
+            position: relative;
+            top: 40px;
+            width: 30%;
+            margin-right: 50px;
+        }
+
+        @media (max-width: 768px) {
+        .maintitle {
+            font-size: 40px;
+            text-align: center;
+        }
+
+        .taglinebox {
+            width: 90%;
+            font-size: 20px;
+            height: auto;
+            padding: 10px;
+            margin: 0 auto;
+        }
+
+
+        .green-header {
+            padding: 20px;
+            background-size: 180px auto, 260px auto, 200px auto;
+            background-position: 80px top, center top 20px, right 50px; 
+            background-repeat: no-repeat, no-repeat, no-repeat;
+        }
+        }
+        
+        @media (max-width: 480px) {
+            .green-header {
+            background-size: 120px auto, 320px auto, 200px auto; 
+            background-position: left 100px, center 0px, right 70px;
+            }
+        }
+
+        @media (max-width: 1000px) {
+        .role {
+            width: 100%;
+        }
+
+        .choose .icon{
+            width: 20%;
+        }
+        
+        .choose {
+            font-size: 5vw;
+        }
+
+        }
